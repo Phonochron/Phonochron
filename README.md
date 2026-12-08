@@ -1,32 +1,44 @@
-# Hi, I'm Andrew Wijaya
+# Andrew Wijaya
 
-I'm a Computer Science undergraduate at BINUS University, specializing in Intelligent Systems. I work on applied machine learning projects, from data preparation and model evaluation to building interfaces that make predictions easier to explore.
+**Computer Science undergraduate · Applied AI & Machine Learning**
 
-My interests include computer vision, natural language processing, and practical AI applications.
+I explore how machine learning can move from an experiment into something people can inspect and use. I study Computer Science at BINUS University, specializing in Intelligent Systems, and build projects across computer vision, credit-risk analytics, and natural language processing.
 
-## Selected Projects
+**Phonochron** is where I bring that work together: the problem, the system, the evidence, and the questions still worth testing.
 
-### [Avilunex](https://github.com/Phonochron/Avilunex)
-A computer vision application for analyzing poultry images and videos, with a dashboard for exploring detection results and system status.
+[Portfolio](https://phonochron.dev) · [LinkedIn](https://www.linkedin.com/in/andrew-wijaya-26a737326/)
 
-### [Credyrix](https://github.com/Phonochron/Credyrix)
-A credit-risk analytics dashboard for exploring historical credit card data, model evidence, and simulated lending scenarios. [Live demo](https://credyrix-main.streamlit.app/).
+---
 
-### [Pilah AI](https://github.com/Phonochron/pilah-ai)
-A waste image classification prototype using MobileNetV3 Small and ONNX Runtime to estimate the material category of a single item. [Live demo](https://pilah-ai.vercel.app/).
+## From question to working prototype
 
-### [Cadensig](https://github.com/Phonochron/Cadensig)
-A keystroke dynamics project exploring typing patterns through a browser-based practice interface and a separate biometric model benchmark. [Live demo](https://cadensig.vercel.app/).
+| Question | Project | What you can explore |
+| :--- | :--- | :--- |
+| Which products might be at risk of becoming food waste? | [**WISE AI**](https://github.com/Phonochron/WISE) | Retail inventory analysis, risk estimates, and recommendations for staff review. [Live demo](https://wise-bay.vercel.app/) |
+| Can reconstruction error help reveal unusual records? | [**P.C.A.**](https://github.com/Phonochron/PCA-Anomaly) | An interactive anomaly explorer alongside a separate PCA research experiment. [Live demo](https://pca-anomaly.vercel.app/) |
+| How well does a news classifier carry over to a different dataset? | [**News Signal**](https://github.com/Phonochron/News-Signal) | Text-classification experiments, model comparisons, and cross-dataset evaluation. |
+| Can a model estimate the material in a photo? | [**Pilah AI**](https://github.com/Phonochron/pilah-ai) | Six-class image classification using MobileNetV3 Small and ONNX Runtime. [Live demo](https://pilah-ai.vercel.app/) |
+| Can typing rhythm provide a second identity signal? | [**Cadensig**](https://github.com/Phonochron/Cadensig) | Browser-based typing practice and a separately evaluated keystroke verifier. [Live demo](https://cadensig.vercel.app/) |
+| What can image analysis reveal about a visible flock? | [**Avilunex**](https://github.com/Phonochron/Avilunex) | Local poultry image and video analysis with detection and spatial summaries. |
+| How can historical credit data be explored? | [**Credyrix**](https://github.com/Phonochron/Credyrix) | Credit-card portfolio analysis, model evidence, and separate synthetic lending scenarios. [Live demo](https://credyrix-main.streamlit.app/) |
 
-## Technologies
+## How I approach a project
 
-**Machine learning:** Python, PyTorch, scikit-learn, XGBoost  
-**Computer vision and inference:** OpenCV, YOLO, ONNX Runtime  
-**Data and analysis:** pandas, NumPy, SQL, Jupyter  
-**Application development:** Flask, FastAPI, Streamlit, React
+**Frame the problem** — define what the system is meant to help someone understand.
 
-## Connect
+**Build and evaluate** — prepare data, compare methods, and inspect the results alongside their limitations.
 
-- Portfolio: [phonochron.dev](https://phonochron.dev)
-- LinkedIn: [Andrew Wijaya](https://www.linkedin.com/in/andrew-wijaya-26a737326/)
-- GitHub: [@Phonochron](https://github.com/Phonochron)
+**Make it usable** — connect the work to an interface or API so the workflow and evidence can be explored.
+
+## Tools I work with
+
+- **Machine learning:** Python, PyTorch, scikit-learn, XGBoost
+- **Computer vision and inference:** OpenCV, YOLO, ONNX Runtime
+- **Data and experimentation:** pandas, NumPy, SQL, Jupyter
+- **Applications:** Flask, FastAPI, Streamlit, React
+
+---
+
+I value clear explanations, reproducible work, and honest discussion of what a prototype can—and cannot yet—show.
+
+[Explore my portfolio](https://phonochron.dev) · [Connect on LinkedIn](https://www.linkedin.com/in/andrew-wijaya-26a737326/)
